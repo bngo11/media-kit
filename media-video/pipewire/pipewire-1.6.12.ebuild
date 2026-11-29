@@ -10,7 +10,7 @@ RESTRICT="mirror"
 
 DESCRIPTION="Multimedia processing graphs"
 HOMEPAGE="http://pipewire.org/"
-SRC_URI="https://github.com/PipeWire/pipewire/tarball/4287f31510771fc999f8a58a024c81ca10b8d55f -> pipewire-1.6.11-4287f31.tar.gz"
+SRC_URI="https://github.com/PipeWire/pipewire/tarball/d3069f761fe7d6e54980d55d59de22ce8cdf6bb4 -> pipewire-1.6.12-d3069f7.tar.gz"
 
 LICENSE="MIT LGPL-2.1+ GPL-2"
 SLOT="0"

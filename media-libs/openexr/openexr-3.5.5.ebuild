@@ -8,7 +8,7 @@ MY_PN=OpenEXR
 
 DESCRIPTION="ILM's OpenEXR high dynamic-range image file format libraries"
 HOMEPAGE="https://www.openexr.com/"
-SRC_URI="https://github.com/AcademySoftwareFoundation/openexr/tarball/b3c84de75d683d9fca2cf0df2358c0e029d143aa -> openexr-3.5.4-b3c84de.tar.gz"
+SRC_URI="https://github.com/AcademySoftwareFoundation/openexr/tarball/3bb121fa05b63feb505620e69de1cbb064681cf6 -> openexr-3.5.5-3bb121f.tar.gz"
 
 LICENSE="BSD"
 SLOT="0/${PV}"
