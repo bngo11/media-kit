@@ -6,7 +6,7 @@ inherit autotools flag-o-matic
 
 DESCRIPTION="Simple Direct Media Layer"
 HOMEPAGE="https://www.libsdl.org/"
-SRC_URI="https://github.com/libsdl-org/SDL/tarball/f00dc919ca35b9756316e86c4777392de442f9b2 -> SDL-3.4.20-f00dc91.tar.gz"
+SRC_URI="https://github.com/libsdl-org/SDL/tarball/4efb4a0d95e8187a77f2574d197e6843e483c5bf -> SDL-3.4.22-4efb4a0.tar.gz"
 
 LICENSE="ZLIB"
 SLOT="0"

@@ -7,7 +7,7 @@ inherit optfeature python-single-r1
 
 DESCRIPTION="A youtube-dl fork with additional features and fixes"
 HOMEPAGE="https://github.com/yt-dlp/yt-dlp"
-SRC_URI="https://github.com/yt-dlp/yt-dlp/tarball/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408 -> yt-dlp-2026.11.23-6f73a8d.tar.gz"
+SRC_URI="https://github.com/yt-dlp/yt-dlp/tarball/8e2116f51251506f0f041f089695a375b528ed4b -> yt-dlp-2026.12.06-8e2116f.tar.gz"
 
 LICENSE="Unlicense"
 SLOT="0"

@@ -4,7 +4,7 @@ EAPI=7
 
 DESCRIPTION="Image decoding for many popular formats for SDL."
 HOMEPAGE="https://www.libsdl.org/projects/SDL_image/"
-SRC_URI="https://github.com/libsdl-org/SDL_image/tarball/0891fc30428b518e7d018677bd6fa95c1a50f4c6 -> SDL_image-3.4.8-0891fc3.tar.gz"
+SRC_URI="https://github.com/libsdl-org/SDL_image/tarball/9c8724d8d375b5576571ab1da7dd4ae384406308 -> SDL_image-3.4.10-9c8724d.tar.gz"
 
 LICENSE="ZLIB"
 SLOT="0"

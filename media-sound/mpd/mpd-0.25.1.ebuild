@@ -6,7 +6,7 @@ inherit flag-o-matic linux-info meson xdg-utils user
 
 DESCRIPTION="The Music Player Daemon (mpd)"
 HOMEPAGE="https://www.musicpd.org https://github.com/MusicPlayerDaemon/MPD"
-SRC_URI="https://github.com/MusicPlayerDaemon/mpd/tarball/e411a30052b1417523f8d9032ac9a69596ed098b -> mpd-0.25-e411a30.tar.gz"
+SRC_URI="https://github.com/MusicPlayerDaemon/mpd/tarball/9ae6703aa16b6140016aec643beb7338c01a7cc8 -> mpd-0.25.1-9ae6703.tar.gz"
 
 LICENSE="GPL-2"
 SLOT="0"

@@ -6,7 +6,7 @@ inherit cmake xdg virtualx
 
 DESCRIPTION="MIDI and audio sequencer and notation editor"
 HOMEPAGE="https://www.rosegardenmusic.com/"
-SRC_URI="https://github.com/tedfelix/rosegarden-official/tarball/6c315d2d753cfe83d50ebe40a140973f527bf195 -> rosegarden-official-26.06-6c315d2.tar.gz"
+SRC_URI="https://github.com/tedfelix/rosegarden-official/tarball/24387f7cda61da2fd8f8057fb193138ff65f6374 -> rosegarden-official-26.12-24387f7.tar.gz"
 #SRC_URI="mirror://sourceforge/${PN}/${P}.tar.bz2"
 
 LICENSE="GPL-2"

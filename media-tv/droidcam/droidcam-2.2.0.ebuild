@@ -7,7 +7,7 @@ inherit desktop eutils linux-mod readme.gentoo-r1 xdg
 DESCRIPTION="Use android phone as webcam, using a v4l device driver and app"
 HOMEPAGE="https://www.dev47apps.com/droidcam/linux/
 	https://github.com/aramg/droidcam"
-SRC_URI="https://github.com/dev47apps/droidcam/tarball/c8a0cc97663d90fe427d2c623b202628f8e95a17 -> droidcam-2.1.7-c8a0cc9.tar.gz"
+SRC_URI="https://github.com/dev47apps/droidcam/tarball/f0bb3de08203a409f05792c1ef3fa04701da81dd -> droidcam-2.2.0-f0bb3de.tar.gz"
 
 KEYWORDS="*"
 LICENSE="GPL-2"
