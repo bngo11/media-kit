@@ -7,7 +7,7 @@ inherit perl-module
 
 DESCRIPTION="Read and write meta information in image, audio and video files"
 HOMEPAGE="https://${PN}.org/ https://${PN}.sourceforge.net https://github.com/exiftool/exiftool"
-SRC_URI="https://github.com/exiftool/exiftool/tarball/6585aa948d4b757314e915ab942a3735130536da -> exiftool-13.66-6585aa9.tar.gz"
+SRC_URI="https://github.com/exiftool/exiftool/tarball/7bc31d0e8fd8054cc1879d037b0a6703d29c4711 -> exiftool-13.67-7bc31d0.tar.gz"
 
 SLOT="0"
 KEYWORDS="*"

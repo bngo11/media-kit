@@ -9,6 +9,6 @@ KEYWORDS=*
 LICENSE=|| ( Artistic GPL-1+ )
 RDEPEND=dev-lang/perl:=
 SLOT=0
-SRC_URI=https://github.com/exiftool/exiftool/tarball/6585aa948d4b757314e915ab942a3735130536da -> exiftool-13.66-6585aa9.tar.gz
+SRC_URI=https://github.com/exiftool/exiftool/tarball/7bc31d0e8fd8054cc1879d037b0a6703d29c4711 -> exiftool-13.67-7bc31d0.tar.gz
 _eclasses_=multiprocessing	cac3169468f893670dac3e7cb940e045	perl-functions	d0d18687b96ee3d2307b88eefdd1735b	perl-module	768f1dfc0a27ff40f1ece5cb8c22714a
-_md5_=25622a84f74b5d50a68c0364ba02717c
+_md5_=3a09331a9c742629ae61efa3c4508ecd
