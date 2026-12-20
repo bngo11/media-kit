@@ -8,7 +8,7 @@ inherit font python-any-r1
 DESCRIPTION="Google Noto Emoji fonts"
 HOMEPAGE="https://www.google.com/get/noto/ https://github.com/googlefonts/noto-emoji"
 
-SRC_URI="https://github.com/googlefonts/noto-emoji/tarball/99701e07d3d1fe1bdbcdb14964547f0fd592966f -> noto-emoji-20261026-99701e07d3d1fe1bdbcdb14964547f0fd592966f.tar.gz"
+SRC_URI="https://github.com/googlefonts/noto-emoji/tarball/3f09871afd5de7289104b2feb6192f5c196af32a -> noto-emoji-20261214-3f09871afd5de7289104b2feb6192f5c196af32a.tar.gz"
 
 LICENSE="Apache-2.0 OFL-1.1"
 SLOT="0"

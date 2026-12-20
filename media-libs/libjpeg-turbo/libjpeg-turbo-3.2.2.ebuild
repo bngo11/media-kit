@@ -6,7 +6,7 @@ inherit cmake java-pkg-opt-2
 
 DESCRIPTION="MMX, SSE, and SSE2 SIMD accelerated JPEG library"
 HOMEPAGE="https://libjpeg-turbo.org/ https://sourceforge.net/projects/libjpeg-turbo/"
-SRC_URI="https://github.com/libjpeg-turbo/libjpeg-turbo/tarball/7b4993786d856cbccabfc0ed2f923ba000e326cc -> libjpeg-turbo-3.2.1-7b49937.tar.gz"
+SRC_URI="https://github.com/libjpeg-turbo/libjpeg-turbo/tarball/1c00544ba99ec151c3f4aa3c93c099f9079950cc -> libjpeg-turbo-3.2.2-1c00544.tar.gz"
 
 LICENSE="BSD IJG ZLIB"
 SLOT="0/0.2"

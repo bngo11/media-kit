@@ -4,7 +4,7 @@ EAPI=7
 
 DESCRIPTION="A community-driven collection of themes for spicetify"
 HOMEPAGE="https://github.com/morpheusthewhite/spicetify-themes"
-SRC_URI="https://github.com/morpheusthewhite/spicetify-themes/archive/d1f603a5d72b4c4850297923f3811b8666e1cb55.tar.gz -> spicetify-themes-20261213.tar.gz"
+SRC_URI="https://github.com/morpheusthewhite/spicetify-themes/archive/78a2b38413c2b4fb64b44ffeab2bc41b04dd11ce.tar.gz -> spicetify-themes-20261214.tar.gz"
 
 LICENSE="MIT"
 SLOT="0"
