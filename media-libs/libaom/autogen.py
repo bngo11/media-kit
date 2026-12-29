@@ -26,6 +26,7 @@ async def generate(hub, **pkginfo):
 		url = f"https://storage.googleapis.com/aom-releases/{final_name}"
 		ebuild = hub.pkgtools.ebuild.BreezyBuild(
 			**pkginfo,
+			slot=version.split(".")[0],
 			version=version,
 			artifacts=[hub.pkgtools.ebuild.Artifact(url=url, final_name=final_name)],
 		)
