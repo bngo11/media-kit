@@ -7,7 +7,7 @@ inherit cmake
 DESCRIPTION="Implementation of the codec specified in the JPEG-2000 Part-1 standard"
 HOMEPAGE="https://www.ece.uvic.ca/~mdadams/jasper/"
 
-SRC_URI="https://github.com/jasper-software/jasper/tarball/445f231bb03be1538acfcfb738bb4272307b8f53 -> jasper-4.3.0-445f231.tar.gz"
+SRC_URI="https://github.com/jasper-software/jasper/tarball/ce49b0d0b7e893066f14dc75c9e7aac884c686a7 -> jasper-4.3.1-ce49b0d.tar.gz"
 
 # We limit memory usage to 128 MiB by default, specified in bytes
 : ${JASPER_MEM_LIMIT:=134217728}
