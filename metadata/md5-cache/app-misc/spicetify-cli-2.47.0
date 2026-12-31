@@ -1,0 +1,13 @@
+BDEPEND=>=dev-lang/go-1.12 app-arch/unzip
+DEFINED_PHASES=compile install postinst prepare unpack
+DESCRIPTION=Commandline tool to customize Spotify client.
+EAPI=7
+HOMEPAGE=https://github.com/khanhas/spicetify-cli
+IUSE=hook
+KEYWORDS=*
+LICENSE=Apache-2.0 BSD GPL-3 MIT
+RESTRICT=strip
+SLOT=0
+SRC_URI=https://github.com/spicetify/spicetify-cli/tarball/4bd44494d80b94b0d1613a9bf125c40bdbb0b5f8 -> spicetify-cli-2.47.0-4bd4449.tar.gz https://direct.funtoo.org/ea/ee/41/eaee41ac10639cb09d1f724ac8e7122c63afcf2823602be4ccbbb16e0314ea38b5e674bdfe6ab6194797e2ed3de002bac6c0059419f044df40de5d6e9da5b72e -> spicetify-cli-2.47.0-funtoo-go-bundle-98bd3f895fe9a601ef7cedaafabd06ddceef5d54962910953c30886a7666d733c93de865225d64ac53c63439b7c30ca7b44631712e0c803ec3d87135f79f29f4.tar.gz
+_eclasses_=go-module	cb10a443c46556a15ed035d7a99128e8	xdg-utils	14d00d009167652b1fa363e55effe213
+_md5_=49a06a1f9678ac5283aba47dded682ef
