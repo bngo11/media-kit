@@ -10,5 +10,5 @@ LICENSE=GPL-2+ BSD-2
 RDEPEND=dev-qt/qtcore:5 dev-qt/qtdbus:5 dev-qt/qtgui:5= dev-qt/qtnetwork:5[ssl] dev-qt/qtscript:5 dev-qt/qtsingleapplication[X,qt5(+)] dev-qt/qtwidgets:5 dev-qt/qtxml:5 sys-libs/zlib autoshutdown? ( dev-qt/qtdbus:5 ) mpris? ( dev-qt/qtdbus:5 ) media-video/mpv[libass(+),X]
 SLOT=0
 SRC_URI=https://github.com/smplayer-dev/smplayer/tarball/9f220c00249641be48f862c79798c8044699b5f4 -> smplayer-26.8.29-9f220c0.tar.gz
-_eclasses_=estack	43ddf5aaffa7a8d0482df54d25a66a1f	multilib	d410501a125f99ffb560b0c523cd3d1e	plocale	89c6aac5da68423465e6fd79fb4ad5fb	qmake-utils	bdf97e69a34b864d6d545f4ec3143ff7	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg	ebab6c5495b71dbdc738843dbc97b71e	xdg-utils	91bb690f22373080fa695be019b7ef94
+_eclasses_=estack	43ddf5aaffa7a8d0482df54d25a66a1f	multilib	d410501a125f99ffb560b0c523cd3d1e	plocale	89c6aac5da68423465e6fd79fb4ad5fb	qmake-utils	bdf97e69a34b864d6d545f4ec3143ff7	toolchain-funcs	24921b57d6561d87cbef4916a296ada4	xdg	c7ba313ea1eaf266f95cc6235f7d6a07	xdg-utils	14d00d009167652b1fa363e55effe213
 _md5_=d901e7293b5deae89cabc955ed48251f

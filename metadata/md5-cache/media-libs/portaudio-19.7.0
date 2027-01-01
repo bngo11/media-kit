@@ -10,5 +10,5 @@ LICENSE=MIT
 RDEPEND=alsa? ( >=media-libs/alsa-lib-1.0.27.2 ) jack? ( virtual/jack )
 SLOT=0
 SRC_URI=https://github.com/PortAudio/portaudio/tarball/147dd722548358763a8b649b3e4b41dfffbcfbb6 -> portaudio-19.7.0-147dd72.tar.gz
-_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
 _md5_=5afd44d282c52d785c673775e430a9bb

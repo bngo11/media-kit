@@ -8,5 +8,5 @@ LICENSE=GPL-2
 RDEPEND=net-dns/avahi net-libs/gnutls dev-libs/libxml2 virtual/jpeg media-libs/libpng media-gfx/sane-backends
 SLOT=0
 SRC_URI=https://github.com/alexpevzner/sane-airscan/tarball/9da18d88c88f542671b24fc0433dd7d69dcb0132 -> sane-airscan-0.99.38-9da18d8.tar.gz
-_eclasses_=multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_eclasses_=multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
 _md5_=f1e9fef1bf28be5fe51cb9e01a6e94ed
