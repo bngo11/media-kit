@@ -1,0 +1,14 @@
+BDEPEND=>=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=configure install prepare
+DEPEND=sys-libs/zlib:=
+DESCRIPTION=Portable Network Graphics library
+EAPI=8
+HOMEPAGE=http://www.libpng.org/
+IUSE=cpu_flags_arm_neon cpu_flags_x86_sse static-libs
+KEYWORDS=*
+LICENSE=libpng2
+RDEPEND=sys-libs/zlib:=
+SLOT=0/16
+SRC_URI=https://github.com/pnggroup/libpng/tarball/cd952f49f95bb27154ae77dbb103032d95f6e580 -> libpng-1.6.59-cd952f4.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	5d35e1ee93a7edfd2052fe07b8771b95	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=ca62c9bc2a50a337a940f5de8d3c2ef6

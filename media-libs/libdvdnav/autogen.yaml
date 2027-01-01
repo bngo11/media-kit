@@ -1,0 +1,8 @@
+libdvdnav_rule:
+  generator: gnu-1
+  packages:
+    - libdvdnav:
+        base_url: https://get.videolan.org/libdvdnav/
+        dir_paths:
+          - '(\d[\d.]*)'
+        compression: xz

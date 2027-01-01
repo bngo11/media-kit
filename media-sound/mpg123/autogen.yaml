@@ -1,0 +1,6 @@
+mpg123_rule:
+  generator: gnu-1
+  packages:
+    - mpg123:
+        base_url: https://www.mpg123.de/download/
+        compression: bz2

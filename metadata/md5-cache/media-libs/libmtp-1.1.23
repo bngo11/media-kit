@@ -1,0 +1,14 @@
+BDEPEND=sys-devel/gettext virtual/pkgconfig doc? ( app-doc/doxygen ) >=app-portage/elt-patches-20170815 virtual/pkgconfig
+DEFINED_PHASES=configure install prepare setup
+DEPEND=virtual/libiconv virtual/libusb:1 crypt? ( dev-libs/libgcrypt:0= ) sys-apps/shadow
+DESCRIPTION=Implementation of Microsoft's Media Transfer Protocol (MTP)
+EAPI=8
+HOMEPAGE=https://libmtp.sourceforge.net/
+IUSE=+crypt doc examples static-libs
+KEYWORDS=*
+LICENSE=LGPL-2.1
+RDEPEND=virtual/libiconv virtual/libusb:1 crypt? ( dev-libs/libgcrypt:0= )
+SLOT=0/9
+SRC_URI=https://github.com/libmtp/libmtp/releases/download/v1.1.23/libmtp-1.1.23.tar.gz -> libmtp-1.1.23.tar.gz
+_eclasses_=libtool	5d35e1ee93a7edfd2052fe07b8771b95	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	udev	081500e1dbed056c17b4e8dfdbadbf19	user	875055ddd565382c728563992ae3abf7
+_md5_=92fa8e2380f87229bfa71c9cd09c54da

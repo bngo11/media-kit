@@ -1,38 +1,39 @@
-# Copyright 1999-2020 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
-EAPI=7
+EAPI=8
+
+inherit autotools
 
 DESCRIPTION="C library for encoding data in a QR Code symbol"
 HOMEPAGE="https://fukuchi.org/works/qrencode/"
-SRC_URI="https://fukuchi.org/works/${PN}/${P}.tar.bz2"
+SRC_URI="https://github.com/fukuchi/libqrencode/tarball/715e29fd4cd71b6e452ae0f4e36d917b43122ce8 -> libqrencode-4.1.1-715e29f.tar.gz"
 
 LICENSE="LGPL-2"
 SLOT="0/4"
-KEYWORDS="~alpha amd64 arm arm64 ~hppa ~ia64 ~mips ppc ppc64 ~riscv sparc x86 ~x64-macos"
-IUSE="test"
+KEYWORDS="*"
+IUSE="+png test"
 RESTRICT="!test? ( test )"
 
-RDEPEND="media-libs/libpng:0="
-DEPEND="${RDEPEND}
-	virtual/pkgconfig"
+RDEPEND="png? ( media-libs/libpng:0= )"
+DEPEND="${RDEPEND}"
+BDEPEND="virtual/pkgconfig"
 
-src_configure() {
-	local myconf=(
-		$(use_with test tests)
-		# TODO: figure out how to make SDL check fail as the SDL test
-		# program is not useful
-	)
-
-	econf "${myconf[@]}"
+post_src_unpack() {
+	if [ ! -d "${S}" ]; then
+		mv "${WORKDIR}"/fukuchi-* "${S}" || die
+	fi
 }
 
-src_test() {
-	cd tests || die
-	./test_basic.sh || die
+src_prepare() {
+	default
+	eautoreconf
+}
+
+src_configure() {
+	econf 		--with-tools 		$(use_with png) 		$(use_with test tests)
 }
 
 src_install() {
 	default
-	find "${D}" -name '*.la' -delete || die
+	find "${ED}" -name '*.la' -delete || die
 }

@@ -1,0 +1,9 @@
+libpng_rule:
+  generator: github-1
+  packages:
+    - libpng:
+        github:
+          user: pnggroup
+          repo: libpng
+          query: tags
+          select: '^v1\.6\.\d+$'

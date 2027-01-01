@@ -1,0 +1,14 @@
+BDEPEND=virtual/pkgconfig >=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=configure install prepare pretend setup
+DEPEND=jpeg? ( media-libs/libjpeg-turbo:= ) lcms? ( >=media-libs/lcms-2.5:2 ) zlib? ( sys-libs/zlib:= )
+DESCRIPTION=LibRaw is a library for reading RAW files obtained from digital photo cameras
+EAPI=8
+HOMEPAGE=https://www.libraw.org/ https://github.com/LibRaw/LibRaw
+IUSE=examples hardened jpeg +lcms openmp zlib
+KEYWORDS=*
+LICENSE=LGPL-2.1 CDDL
+RDEPEND=jpeg? ( media-libs/libjpeg-turbo:= ) lcms? ( >=media-libs/lcms-2.5:2 ) zlib? ( sys-libs/zlib:= )
+SLOT=0/0.22.3
+SRC_URI=https://github.com/LibRaw/LibRaw/tarball/75d153244abb2e0cdbe0b0651743a6fefc26eebd -> LibRaw-0.22.3-75d1532.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	libtool	5d35e1ee93a7edfd2052fe07b8771b95	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=f45d6523a012196e902bedf222dfd56d

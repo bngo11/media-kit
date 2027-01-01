@@ -1,0 +1,15 @@
+BDEPEND=virtual/pkgconfig test? ( dev-lang/perl )
+DEFINED_PHASES=configure install
+DEPEND=sndfile? ( >=media-libs/libsndfile-1.0.25 )
+DESCRIPTION=An optimised MPEG Audio Layer 2 (MP2) encoder
+EAPI=8
+HOMEPAGE=https://www.twolame.org
+IUSE=+sndfile static-libs test
+KEYWORDS=*
+LICENSE=GPL-2
+RDEPEND=sndfile? ( >=media-libs/libsndfile-1.0.25 )
+REQUIRED_USE=test? ( sndfile )
+RESTRICT=!test? ( test )
+SLOT=0
+SRC_URI=https://github.com/njh/twolame/releases/download/0.4.0/twolame-0.4.0.tar.gz -> twolame-0.4.0.tar.gz
+_md5_=8922c1619f7e9f2f19b0ed5f32663a5a

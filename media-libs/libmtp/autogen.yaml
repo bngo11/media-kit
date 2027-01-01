@@ -1,0 +1,9 @@
+libmtp_rule:
+  generator: github-1
+  packages:
+    - libmtp:
+        github:
+          user: libmtp
+          repo: libmtp
+          query: releases
+          tarball: libmtp-{version}.tar.gz

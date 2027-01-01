@@ -1,0 +1,9 @@
+libsndfile_rule:
+  generator: github-1
+  packages:
+    - libsndfile:
+        github:
+          user: libsndfile
+          repo: libsndfile
+          query: releases
+          tarball: libsndfile-{version}.tar.xz

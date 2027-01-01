@@ -1,0 +1,8 @@
+faad2_rule:
+  generator: github-1
+  packages:
+    - faad2:
+        github:
+          user: knik0
+          repo: faad2
+          query: releases

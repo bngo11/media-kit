@@ -1,0 +1,6 @@
+sbc_rule:
+  generator: gnu-1
+  packages:
+    - sbc:
+        base_url: https://www.kernel.org/pub/linux/bluetooth/
+        compression: xz

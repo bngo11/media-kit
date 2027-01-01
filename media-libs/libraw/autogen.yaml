@@ -1,0 +1,8 @@
+libraw_rule:
+  generator: github-1
+  packages:
+    - libraw:
+        github:
+          user: LibRaw
+          repo: LibRaw
+          query: releases

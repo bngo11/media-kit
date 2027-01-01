@@ -1,0 +1,9 @@
+twolame_rule:
+  generator: github-1
+  packages:
+    - twolame:
+        github:
+          user: njh
+          repo: twolame
+          query: releases
+          tarball: twolame-{version}.tar.gz

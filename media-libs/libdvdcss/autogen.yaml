@@ -1,0 +1,8 @@
+libdvdcss_rule:
+  generator: gnu-1
+  packages:
+    - libdvdcss:
+        base_url: https://get.videolan.org/libdvdcss/
+        dir_paths:
+          - '(\d[\d.]*)'
+        compression: xz

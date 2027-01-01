@@ -1,0 +1,9 @@
+opus_rule:
+  generator: github-1
+  packages:
+    - opus:
+        github:
+          user: xiph
+          repo: opus
+          query: releases
+          tarball: opus-{version}.tar.gz

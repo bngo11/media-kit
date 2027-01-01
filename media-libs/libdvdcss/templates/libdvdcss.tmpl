@@ -1,0 +1,24 @@
+# Distributed under the terms of the GNU General Public License v2
+
+EAPI=8
+
+inherit meson
+
+DESCRIPTION="A portable abstraction library for DVD decryption"
+HOMEPAGE="https://www.videolan.org/developers/libdvdcss.html"
+SRC_URI="{{src_uri}}"
+
+LICENSE="GPL-2"
+SLOT="1.2"
+KEYWORDS="*"
+IUSE="doc"
+
+BDEPEND="doc? ( app-doc/doxygen )"
+
+src_configure() {
+	local emesonargs=(
+		-Ddefault_library=shared
+		$(meson_feature doc docs)
+	)
+	meson_src_configure
+}

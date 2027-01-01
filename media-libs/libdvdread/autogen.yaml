@@ -1,0 +1,8 @@
+libdvdread_rule:
+  generator: gnu-1
+  packages:
+    - libdvdread:
+        base_url: https://get.videolan.org/libdvdread/
+        dir_paths:
+          - '(\d[\d.]*)'
+        compression: xz

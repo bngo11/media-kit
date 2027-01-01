@@ -1,0 +1,15 @@
+BDEPEND=|| ( dev-lang/python:3.12 dev-lang/python:3.14 ) virtual/pkgconfig
+DEFINED_PHASES=configure install prepare setup
+DEPEND=!minimal? ( media-libs/flac:= media-libs/libogg:= media-libs/libvorbis:= media-libs/opus:= media-sound/lame:= media-sound/mpg123:= ) alsa? ( media-libs/alsa-lib:= ) sqlite? ( dev-db/sqlite )
+DESCRIPTION=C library for reading and writing files containing sampled sound
+EAPI=8
+HOMEPAGE=https://libsndfile.github.io/libsndfile/
+IUSE=alsa minimal sqlite test
+KEYWORDS=*
+LICENSE=LGPL-2.1
+RDEPEND=!minimal? ( media-libs/flac:= media-libs/libogg:= media-libs/libvorbis:= media-libs/opus:= media-sound/lame:= media-sound/mpg123:= ) alsa? ( media-libs/alsa-lib:= ) sqlite? ( dev-db/sqlite )
+RESTRICT=!test? ( test )
+SLOT=0
+SRC_URI=https://github.com/libsndfile/libsndfile/releases/download/1.2.2/libsndfile-1.2.2.tar.xz -> libsndfile-1.2.2.tar.xz
+_eclasses_=eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-any-r1	535228020ecaff41cf3539a63513bf58	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=dbceee8e999eec2defc71a015c39b9db

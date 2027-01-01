@@ -1,0 +1,9 @@
+libogg_rule:
+  generator: github-1
+  packages:
+    - libogg:
+        github:
+          user: xiph
+          repo: ogg
+          query: releases
+          tarball: libogg-{version}.tar.xz
