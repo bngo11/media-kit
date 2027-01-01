@@ -9,5 +9,5 @@ LICENSE=Apache-2.0 BSD GPL-3 MIT
 RESTRICT=strip
 SLOT=0
 SRC_URI=https://github.com/spicetify/spicetify-cli/tarball/4bd44494d80b94b0d1613a9bf125c40bdbb0b5f8 -> spicetify-cli-2.47.0-4bd4449.tar.gz https://direct.funtoo.org/ea/ee/41/eaee41ac10639cb09d1f724ac8e7122c63afcf2823602be4ccbbb16e0314ea38b5e674bdfe6ab6194797e2ed3de002bac6c0059419f044df40de5d6e9da5b72e -> spicetify-cli-2.47.0-funtoo-go-bundle-98bd3f895fe9a601ef7cedaafabd06ddceef5d54962910953c30886a7666d733c93de865225d64ac53c63439b7c30ca7b44631712e0c803ec3d87135f79f29f4.tar.gz
-_eclasses_=go-module	0303dfeb858bd100de378d4a6ca775d9	xdg-utils	91bb690f22373080fa695be019b7ef94
+_eclasses_=go-module	d23e483b85c0d975726610bb00937d7d	xdg-utils	91bb690f22373080fa695be019b7ef94
 _md5_=49a06a1f9678ac5283aba47dded682ef
