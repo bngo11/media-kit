@@ -1,0 +1,14 @@
+BDEPEND=virtual/pkgconfig nls? ( sys-devel/gettext ) !system-ffmpeg? ( dev-lang/yasm[nls=] ) sys-devel/make dev-util/cmake
+DEFINED_PHASES=compile configure install prepare test
+DEPEND=dev-db/sqlite:3 sdl? ( media-libs/libsdl:0 ) system-ffmpeg? ( >=media-video/ffmpeg-9:0[mp3,theora] ) vaapi? ( x11-libs/libva:0= ) vdpau? ( x11-libs/libvdpau:0 ) xv? ( x11-libs/libXv:0 )
+DESCRIPTION=Core libraries for simple video cutting, filtering and encoding tasks
+EAPI=7
+HOMEPAGE=http://fixounet.free.fr/avidemux
+IUSE=debug nls sdl system-ffmpeg vaapi vdpau xv
+KEYWORDS=*
+LICENSE=GPL-1 GPL-2 MIT PSF-2 public-domain
+RDEPEND=dev-db/sqlite:3 sdl? ( media-libs/libsdl:0 ) system-ffmpeg? ( >=media-video/ffmpeg-9:0[mp3,theora] ) vaapi? ( x11-libs/libva:0= ) vdpau? ( x11-libs/libvdpau:0 ) xv? ( x11-libs/libXv:0 ) !<media-libs/avidemux-core-2.8.1 !<media-video/avidemux-2.8.1 nls? ( virtual/libintl:0 )
+SLOT=2.8
+SRC_URI=https://api.github.com/repos/mean00/avidemux2/tarball/2.8.1 -> avidemux-2.8.1.tar.gz
+_eclasses_=cmake	842e41478578690cb4b035483e89a615	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	3c9ca3fcf7c239db0c2d770ade8609ad	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=407fe0e82fcc1bf945feb3c7c7fe038b

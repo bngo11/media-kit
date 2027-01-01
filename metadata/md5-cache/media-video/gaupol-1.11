@@ -1,0 +1,15 @@
+BDEPEND=sys-devel/gettext test? ( app-dicts/myspell-en app-text/enchant[hunspell] app-text/gspell[introspection] ) test? ( app-text/iso-codes dev-python/chardet[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] dev-python/pygobject:3[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] x11-libs/gtk+:3[introspection] spell? ( app-text/gspell[introspection] ) >=dev-python/pytest-7.1.2[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] ) python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] >=dev-python/setuptools-42.0.2[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] test? ( !prefix? ( x11-base/xorg-server[xvfb] ) x11-apps/xhost )
+DEFINED_PHASES=compile configure install postinst postrm prepare test
+DESCRIPTION=A subtitle editor for text-based subtitles
+EAPI=7
+HOMEPAGE=https://otsaloma.io/gaupol/
+IUSE=spell test python_targets_python3_14 python_targets_python3_12 test
+KEYWORDS=*
+LICENSE=GPL-2+
+RDEPEND=app-text/iso-codes dev-python/chardet[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] dev-python/pygobject:3[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] x11-libs/gtk+:3[introspection] spell? ( app-text/gspell[introspection] ) python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 )
+RESTRICT=!test? ( test )
+SLOT=0
+SRC_URI=https://github.com/otsaloma/gaupol/archive/1.11.tar.gz -> gaupol-1.11.tar.gz
+_eclasses_=distutils-r1	6e1f768d946e16ef48112e370ef9d101	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	virtualx	401b718cc14d43a5a7fbe062c4851ba5	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=a9721526a65425ad685c28aaa709a096

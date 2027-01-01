@@ -1,0 +1,14 @@
+BDEPEND=dev-util/ninja dev-util/cmake
+DEFINED_PHASES=compile configure install prepare test unpack
+DEPEND=dev-libs/boost:= sys-libs/zlib[minizip] samples? ( media-libs/freeglut virtual/opengl x11-libs/libX11 )
+DESCRIPTION=Importer library to import assets from 3D files
+EAPI=7
+HOMEPAGE=https://github.com/assimp/assimp
+IUSE=samples
+KEYWORDS=*
+LICENSE=BSD
+RDEPEND=dev-libs/boost:= sys-libs/zlib[minizip] samples? ( media-libs/freeglut virtual/opengl x11-libs/libX11 )
+SLOT=0/5.2.5
+SRC_URI=https://github.com/assimp/assimp/tarball/a79ff6bbce54d3e01186a918dc6374ed55317426 -> assimp-6.0.6-a79ff6b.tar.gz
+_eclasses_=cmake	842e41478578690cb4b035483e89a615	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	3c9ca3fcf7c239db0c2d770ade8609ad	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=2844716495c65ba76bec478d072897a6

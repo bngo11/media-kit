@@ -1,0 +1,16 @@
+BDEPEND=>=dev-util/cmake-3.16.2-r1 virtual/pkgconfig doc? ( app-doc/doxygen dev-texlive/texlive-bibtexextra dev-texlive/texlive-fontsextra dev-texlive/texlive-fontutils dev-texlive/texlive-latex dev-texlive/texlive-latexextra ) test? ( dev-util/cppunit dev-cpp/gtest ) dev-util/ninja dev-util/cmake
+DEFINED_PHASES=compile configure install prepare setup test unpack
+DEPEND=dev-cpp/tbb dev-libs/boost:= dev-libs/c-blosc:= dev-libs/jemalloc:= dev-libs/log4cplus:= media-libs/glfw media-libs/glu >=dev-libs/imath-3:= >=media-libs/openexr-3:= sys-libs/zlib:= x11-libs/libXcursor x11-libs/libXi x11-libs/libXinerama x11-libs/libXrandr blosc? ( dev-libs/c-blosc:= ) python? ( python_single_target_python3_14? ( dev-lang/python:3.14 >=dev-lang/python-exec-2:=[python_targets_python3_14] ) python_single_target_python3_12? ( dev-lang/python:3.12 >=dev-lang/python-exec-2:=[python_targets_python3_12] ) python_single_target_python3_14? ( dev-libs/boost:=[numpy?,python?,python_targets_python3_14(-)] numpy? ( dev-python/numpy[python_targets_python3_14(-)] ) ) python_single_target_python3_12? ( dev-libs/boost:=[numpy?,python?,python_targets_python3_12(-)] numpy? ( dev-python/numpy[python_targets_python3_12(-)] ) ) ) zlib? ( sys-libs/zlib )
+DESCRIPTION=Library for the efficient manipulation of volumetric data
+EAPI=7
+HOMEPAGE=https://www.openvdb.org
+IUSE=cpu_flags_x86_avx cpu_flags_x86_sse4_2 +blosc doc numpy python static-libs test utils zlib abi12-compat abi13-compat +abi14-compat python_single_target_python3_14 python_single_target_python3_12 python_targets_python3_14 python_targets_python3_12
+KEYWORDS=*
+LICENSE=MPL-2.0
+RDEPEND=dev-cpp/tbb dev-libs/boost:= dev-libs/c-blosc:= dev-libs/jemalloc:= dev-libs/log4cplus:= media-libs/glfw media-libs/glu >=dev-libs/imath-3:= >=media-libs/openexr-3:= sys-libs/zlib:= x11-libs/libXcursor x11-libs/libXi x11-libs/libXinerama x11-libs/libXrandr blosc? ( dev-libs/c-blosc:= ) python? ( python_single_target_python3_14? ( dev-lang/python:3.14 >=dev-lang/python-exec-2:=[python_targets_python3_14] ) python_single_target_python3_12? ( dev-lang/python:3.12 >=dev-lang/python-exec-2:=[python_targets_python3_12] ) python_single_target_python3_14? ( dev-libs/boost:=[numpy?,python?,python_targets_python3_14(-)] numpy? ( dev-python/numpy[python_targets_python3_14(-)] ) ) python_single_target_python3_12? ( dev-libs/boost:=[numpy?,python?,python_targets_python3_12(-)] numpy? ( dev-python/numpy[python_targets_python3_12(-)] ) ) ) zlib? ( sys-libs/zlib )
+REQUIRED_USE=numpy? ( python ) ^^ ( abi12-compat abi13-compat abi14-compat ) python? ( ^^ ( python_single_target_python3_14 python_single_target_python3_12 ) )
+RESTRICT=test
+SLOT=0
+SRC_URI=https://github.com/AcademySoftwareFoundation/openvdb/tarball/ecae2bda85744412b0cd47e1b8e1e4e76beb7b88 -> openvdb-14.0.0-ecae2bd.tar.gz
+_eclasses_=cmake	842e41478578690cb4b035483e89a615	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	3c9ca3fcf7c239db0c2d770ade8609ad	python-single-r1	18a22ad2d87e0cec36d9596af008560e	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=1294a1fb74bcaa9736f8e31f2476b073

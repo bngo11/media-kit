@@ -1,0 +1,15 @@
+BDEPEND=doc? ( app-doc/doxygen ) python? ( dev-lang/swig ) dev-util/ninja dev-util/cmake
+DEFINED_PHASES=compile configure install prepare pretend setup test
+DEPEND=dev-libs/jsoncpp:0= dev-libs/protobuf:= dev-qt/qtcore:5 dev-qt/qtgui:5 dev-qt/qtmultimedia:5[widgets] >=media-libs/libopenshot-audio-0.2.1:0= media-video/ffmpeg:0=[encode,x264,xvid,vpx,mp3,theora,vorbis] net-libs/cppzmq net-libs/zeromq imagemagick? ( >=media-gfx/imagemagick-7:0=[cxx] ) opencv? ( >=media-libs/opencv-4.5.2:=[contrib,contribdnn] ) python? ( python_single_target_python3_14? ( dev-lang/python:3.14 >=dev-lang/python-exec-2:=[python_targets_python3_14] ) python_single_target_python3_12? ( dev-lang/python:3.12 >=dev-lang/python-exec-2:=[python_targets_python3_12] ) )
+DESCRIPTION=Video editing library used by OpenShot
+EAPI=7
+HOMEPAGE=https://www.openshot.org/
+IUSE=doc examples +imagemagick +opencv +python python_single_target_python3_14 python_single_target_python3_12 python_targets_python3_14 python_targets_python3_12
+KEYWORDS=amd64 x86
+LICENSE=GPL-3+
+RDEPEND=dev-libs/jsoncpp:0= dev-libs/protobuf:= dev-qt/qtcore:5 dev-qt/qtgui:5 dev-qt/qtmultimedia:5[widgets] >=media-libs/libopenshot-audio-0.2.1:0= media-video/ffmpeg:0=[encode,x264,xvid,vpx,mp3,theora,vorbis] net-libs/cppzmq net-libs/zeromq imagemagick? ( >=media-gfx/imagemagick-7:0=[cxx] ) opencv? ( >=media-libs/opencv-4.5.2:=[contrib,contribdnn] ) python? ( python_single_target_python3_14? ( dev-lang/python:3.14 >=dev-lang/python-exec-2:=[python_targets_python3_14] ) python_single_target_python3_12? ( dev-lang/python:3.12 >=dev-lang/python-exec-2:=[python_targets_python3_12] ) )
+REQUIRED_USE=python? ( ^^ ( python_single_target_python3_14 python_single_target_python3_12 ) )
+SLOT=0/21
+SRC_URI=https://github.com/OpenShot/libopenshot/archive/v0.2.7.tar.gz -> libopenshot-0.2.7.tar.gz
+_eclasses_=cmake	842e41478578690cb4b035483e89a615	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	3c9ca3fcf7c239db0c2d770ade8609ad	python-single-r1	18a22ad2d87e0cec36d9596af008560e	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=4979a2968b20b7b646ae3317aa1b6c3d
