@@ -19,7 +19,7 @@ BDEPEND="doc? ( app-doc/doxygen )"
 src_configure() {
 	local emesonargs=(
 		-Ddefault_library=shared
-		$(meson_feature doc docs)
+		$(meson_use doc enable_docs)
 	)
 	meson_src_configure
 }
