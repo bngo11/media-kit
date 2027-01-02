@@ -9,6 +9,6 @@ KEYWORDS=*
 LICENSE=LGPL-2.1
 RDEPEND=ssl? ( !libressl? ( dev-libs/openssl:0= ) libressl? ( dev-libs/libressl:0= ) )
 SLOT=0/9
-SRC_URI=https://download.live555.com/live.2026.12.29.tar.gz -> live.2026.12.29.tar.gz
+SRC_URI=https://download.live555.com/live.2027.01.01.tar.gz -> live.2027.01.01.tar.gz
 _eclasses_=multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
-_md5_=5b1147384bde118bba8d3cb84af30fd5
+_md5_=2749fa829b5d70974b6e35bc0aa7d9e3

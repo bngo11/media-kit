@@ -6,7 +6,7 @@ inherit toolchain-funcs
 
 DESCRIPTION="Libraries for standards-based RTP/RTCP/RTSP multimedia streaming"
 HOMEPAGE="http://www.live555.com/"
-SRC_URI="https://download.live555.com/live.2026.12.29.tar.gz -> live.2026.12.29.tar.gz"
+SRC_URI="https://download.live555.com/live.2027.01.01.tar.gz -> live.2027.01.01.tar.gz"
 
 LICENSE="LGPL-2.1"
 KEYWORDS="*"
