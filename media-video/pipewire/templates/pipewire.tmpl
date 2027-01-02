@@ -3,7 +3,7 @@
 EAPI=7
 PYTHON_COMPAT=( python3+ )
 
-inherit meson python-any-r1 udev prefix
+inherit dinit meson python-any-r1 udev prefix
 
 
 RESTRICT="mirror"
@@ -215,9 +215,15 @@ src_install() {
 	exeinto /etc/user/init.d
 	newexe "${FILESDIR}/pipewire.initd" pipewire
 
+	# Chimera-style dinit user services
+	dinit_newuser "${FILESDIR}/pipewire.user.dinit" pipewire
+	dinit_enable_user pipewire
+
 	# Enable required wireplumber alsa and bluez monitors
 	if use sound-server; then
 		newexe "${FILESDIR}/pipewire-pulse.initd" pipewire-pulse
+		dinit_newuser "${FILESDIR}/pipewire-pulse.user.dinit" pipewire-pulse
+		dinit_enable_user pipewire-pulse
 
 		insinto /etc/wireplumber/wireplumber.conf.d
 		doins "${FILESDIR}/10-enable-audio-bluetooth.conf"

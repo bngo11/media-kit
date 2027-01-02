@@ -11,7 +11,7 @@ EAPI=7
 
 LUA_COMPAT=( lua5-{3,4} )
 
-inherit lua-single meson systemd
+inherit dinit lua-single meson systemd
 
 #SRC_URI="https://gitlab.freedesktop.org/pipewire/${PN}/-/archive/${PV}/${P}.tar.bz2"
 SRC_URI="{{ src_uri }}"
@@ -86,6 +86,10 @@ src_install() {
 
 	exeinto /etc/user/init.d
 	newexe "${FILESDIR}/wireplumber.initd" wireplumber
+
+	# Chimera-style dinit user service
+	dinit_newuser "${FILESDIR}/wireplumber.user.dinit" wireplumber
+	dinit_enable_user wireplumber
 }
 
 pkg_postinst() {
